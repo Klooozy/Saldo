@@ -33,3 +33,13 @@ google-services.json
 
 # Android Profiling
 *.hprof
+
+
+!/.gitignore
+!/README.md
+!/PRIVACY.md
+!/screens/
+!/screens/purchase.png
+!/screens/question.png
+!/screens/refund.png
+
